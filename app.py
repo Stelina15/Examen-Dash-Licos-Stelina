@@ -1,10 +1,9 @@
-from dash import Dash, html
+from dash import Dash
 import dash_bootstrap_components as dbc
-from pages.page1 import layout as page1_layout
+
+from pages.page2 import layout as page2_layout
 
 app = Dash(__name__, external_stylesheets=[dbc.themes.BOOTSTRAP])
 server = app.server
 
-app.layout = page1_layout
-
-import pages.page1_cb
+app.layout = page2_layout
