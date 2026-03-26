@@ -14,8 +14,10 @@ server = app.server
 
 navbar = dbc.NavbarSimple(
     brand="Application des M1 MECEN",
+    brand_href="/",
     color="info",
     dark=True,
+    className="mb-4",
     children=[
         dbc.NavItem(dbc.NavLink("Comparaison entre région", href="/page1")),
         dbc.NavItem(dbc.NavLink("Affichage des données", href="/page2")),
