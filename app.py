@@ -6,3 +6,5 @@ app = Dash(__name__, external_stylesheets=[dbc.themes.BOOTSTRAP])
 server = app.server
 
 app.layout = page1_layout
+
+import pages.page1_cb
